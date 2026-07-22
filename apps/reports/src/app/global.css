@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@import '../../../../libs/ui/src/theme.css';
+
+/* Tailwind v4's automatic content scan only walks this app's own tree;
+   shared libs live outside it and must be added explicitly. */
+@source '../../../../libs/ui-header/src';
+@source '../../../../libs/ui/src';

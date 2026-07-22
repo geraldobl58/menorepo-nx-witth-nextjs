@@ -1,0 +1,16 @@
+{
+  "name": "shell",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/shell",
+  "projectType": "application",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project shell --web",
+  "targets": {
+    "dev": {
+      "command": "next dev -p 3000",
+      "options": {
+        "cwd": "apps/shell"
+      }
+    }
+  }
+}
